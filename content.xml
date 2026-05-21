@@ -1,0 +1,1543 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605210922096WDBR0</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260521092209EV840I</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Los animales de nuestra granja </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de Aprendizaje para 5º de Educación Primaria </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Carmen Medina Podadera</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779345242128</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+      <odeBlockId>block-1778584589582-rdx5ngh66</odeBlockId>
+      <blockName>Descripción del proyecto</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+          <odeBlockId>block-1778584589582-rdx5ngh66</odeBlockId>
+          <odeIdeviceId>idevice-1778584589579-r964qembl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Bienvenidos a la Situación de Aprendizaje “Los animales de nuestra granja".</p>
+<p style="text-align: justify;">Esta propuesta educativa está dirigida al alumnado de 5º de Educación Primaria.</p>
+<p>El proyecto se centra en los animales de granja, partiendo del contexto cercano del alumnado (entorno rural) y de sus intereses personales. Se aprovecha la experiencia directa de una alumna con una granja familiar y la realidad del entorno para diseñar una situación de aprendizaje significativa basada en la observación y análisis de animales reales.</p>
+<p><br /><strong>Temporalización aproximada</strong></p>
+<p>Entre 6 y 8 sesiones distribuidas en dos semanas:</p>
+<p>Sesiones iniciales (2-3): Introducción a la recogida de datos y a los gráficos.<br />Sesión central (1): Salida a la granja escuela y recogida de información.<br />Sesiones finales (3-4): Organización de datos, representación gráfica e interpretación.</p>
+<p><strong>Materias implicadas</strong></p>
+<p>Matemáticas (principal):<br /></p>
+<ul>
+<li>Recogida y organización de datos.<br /></li>
+<li>Representación de datos mediante pictogramas y gráficos de barras.<br /></li>
+<li>Interpretación de información sencilla.</li>
+</ul>
+<p>Lengua Castellana y Literatura (transversal):<br /></p>
+<ul>
+<li>Comprensión de consignas.<br /></li>
+<li>Expresión oral de conclusiones.<br /></li>
+<li>Conocimiento del Medio (transversal):<br /></li>
+<li>Identificación de animales de granja y su entorno.</li>
+</ul>
+<p><strong>Descripción general del aprendizaje</strong></p>
+<p>El objetivo de esta situación de aprendizaje es que el alumnado desarrolle habilidades básicas de estadística, mediante la recogida, organización, representación e interpretación de datos en un contexto real y significativo.</p>
+<p>Para ello, se utilizará como recurso principal este REA, adaptado a las características del alumnado NEAE. Este recurso actuará como guía estructurada del proceso de aprendizaje.</p>
+<p>A lo largo del proyecto, el alumnado:</p>
+<ul style="list-style-type: square;">
+<li>Recogerá datos reales durante una salida a una granja (tipo y número de animales).<br /></li>
+<li>Participará en una encuesta sencilla dirigida a las familias.<br /></li>
+<li>Organizará la información en tablas visuales.<br /></li>
+<li>Elaborará gráficos estadísticos sencillos (pictogramas y diagramas de barras).<br /></li>
+<li>Interpretará los datos mediante preguntas guiadas incluidas en el REA.</li>
+</ul>
+<p>Este REA incluye apoyos visuales, instrucciones simplificadas y ejemplos facilitando el acceso al aprendizaje y favoreciendo la autonomía progresiva del alumnado.</p>
+<p><br /><strong>Justificación pedagógica</strong></p>
+<p>El diseño de esta situación de aprendizaje se fundamenta en las conclusiones obtenidas en una reflexión sobre la práctica docente, especialmente en relación con el uso de la tecnología y la gestión de dificultades en el aula.</p>
+<p>En primer lugar, se ha tenido en cuenta la necesidad de adaptar el uso de herramientas digitales al nivel competencial del alumnado. </p>
+<p>Se incorpora una planificación más secuenciada y guiada, donde la tecnología no se introduce de forma simultánea al contenido, sino como apoyo progresivo. Esto responde a la dificultades detectadas durante mi práctica docente, relacionadas con la sobrecarga cognitiva del alumnado al tener que gestionar a la vez contenido matemático y herramientas digitales.</p>
+<p>Otro aspecto clave es la anticipación de dificultades técnicas. En este caso, esta herramienta actúa como un recurso estable, previamente diseñado, lo que me permitirá minimizar incidencias y facilitar el seguimiento de la actividad, mejorando el ritmo de la sesión.</p>
+<p>Además, se potencia uno de los elementos que consideramos fundamentales en la enseñanza: la motivación del alumnado a través de contextos reales y cercanos. El uso de la granja como eje del aprendizaje favorece la implicación y facilita la comprensión de los conceptos matemáticos.</p>
+<p>Por otro lado, se incorporan estrategias para fomentar la autonomía del alumnado, como el uso de instrucciones claras y apoyos visuales, reduciendo la dependencia constante del docente.</p>
+<p style="text-align: justify;">Finalmente, esta propuesta pretende acercar las matemáticas a la realidad del alumnado, favoreciendo un aprendizaje significativo, funcional y conectado con su entorno cercano.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778584589579-r964qembl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Bienvenidos a la Situación de Aprendizaje “Los animales de nuestra granja\".</p>\n<p style=\"text-align: justify;\">Esta propuesta educativa está dirigida al alumnado de 5º de Educación Primaria.</p>\n<p>El proyecto se centra en los animales de granja, partiendo del contexto cercano del alumnado (entorno rural) y de sus intereses personales. Se aprovecha la experiencia directa de una alumna con una granja familiar y la realidad del entorno para diseñar una situación de aprendizaje significativa basada en la observación y análisis de animales reales.</p>\n<p><br /><strong>Temporalización aproximada</strong></p>\n<p>Entre 6 y 8 sesiones distribuidas en dos semanas:</p>\n<p>Sesiones iniciales (2-3): Introducción a la recogida de datos y a los gráficos.<br />Sesión central (1): Salida a la granja escuela y recogida de información.<br />Sesiones finales (3-4): Organización de datos, representación gráfica e interpretación.</p>\n<p><strong>Materias implicadas</strong></p>\n<p>Matemáticas (principal):<br /></p>\n<ul>\n<li>Recogida y organización de datos.<br /></li>\n<li>Representación de datos mediante pictogramas y gráficos de barras.<br /></li>\n<li>Interpretación de información sencilla.</li>\n</ul>\n<p>Lengua Castellana y Literatura (transversal):<br /></p>\n<ul>\n<li>Comprensión de consignas.<br /></li>\n<li>Expresión oral de conclusiones.<br /></li>\n<li>Conocimiento del Medio (transversal):<br /></li>\n<li>Identificación de animales de granja y su entorno.</li>\n</ul>\n<p><strong>Descripción general del aprendizaje</strong></p>\n<p>El objetivo de esta situación de aprendizaje es que el alumnado desarrolle habilidades básicas de estadística, mediante la recogida, organización, representación e interpretación de datos en un contexto real y significativo.</p>\n<p>Para ello, se utilizará como recurso principal este REA, adaptado a las características del alumnado NEAE. Este recurso actuará como guía estructurada del proceso de aprendizaje.</p>\n<p>A lo largo del proyecto, el alumnado:</p>\n<ul style=\"list-style-type: square;\">\n<li>Recogerá datos reales durante una salida a una granja (tipo y número de animales).<br /></li>\n<li>Participará en una encuesta sencilla dirigida a las familias.<br /></li>\n<li>Organizará la información en tablas visuales.<br /></li>\n<li>Elaborará gráficos estadísticos sencillos (pictogramas y diagramas de barras).<br /></li>\n<li>Interpretará los datos mediante preguntas guiadas incluidas en el REA.</li>\n</ul>\n<p>Este REA incluye apoyos visuales, instrucciones simplificadas y ejemplos facilitando el acceso al aprendizaje y favoreciendo la autonomía progresiva del alumnado.</p>\n<p><br /><strong>Justificación pedagógica</strong></p>\n<p>El diseño de esta situación de aprendizaje se fundamenta en las conclusiones obtenidas en una reflexión sobre la práctica docente, especialmente en relación con el uso de la tecnología y la gestión de dificultades en el aula.</p>\n<p>En primer lugar, se ha tenido en cuenta la necesidad de adaptar el uso de herramientas digitales al nivel competencial del alumnado. </p>\n<p>Se incorpora una planificación más secuenciada y guiada, donde la tecnología no se introduce de forma simultánea al contenido, sino como apoyo progresivo. Esto responde a la dificultades detectadas durante mi práctica docente, relacionadas con la sobrecarga cognitiva del alumnado al tener que gestionar a la vez contenido matemático y herramientas digitales.</p>\n<p>Otro aspecto clave es la anticipación de dificultades técnicas. En este caso, esta herramienta actúa como un recurso estable, previamente diseñado, lo que me permitirá minimizar incidencias y facilitar el seguimiento de la actividad, mejorando el ritmo de la sesión.</p>\n<p>Además, se potencia uno de los elementos que consideramos fundamentales en la enseñanza: la motivación del alumnado a través de contextos reales y cercanos. El uso de la granja como eje del aprendizaje favorece la implicación y facilita la comprensión de los conceptos matemáticos.</p>\n<p>Por otro lado, se incorporan estrategias para fomentar la autonomía del alumnado, como el uso de instrucciones claras y apoyos visuales, reduciendo la dependencia constante del docente.</p>\n<p style=\"text-align: justify;\">Finalmente, esta propuesta pretende acercar las matemáticas a la realidad del alumnado, favoreciendo un aprendizaje significativo, funcional y conectado con su entorno cercano.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+      <odeBlockId>block-1778585109006-wfr5covfp</odeBlockId>
+      <blockName>La SdA de un vistazo</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+          <odeBlockId>block-1778585109006-wfr5covfp</odeBlockId>
+          <odeIdeviceId>idevice-1778585109003-gobrbl8ig</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/PHOTO-2026-05-05-13-33-27.jpg" title="Los animales de la granja" width="581" height="388" alt="Línea temporal de nuestro proyecto" /><br /></p>
+<p>Carmen Medina Podadera. Los animales de nuestra granja (<a href="https://creativecommons.org/licenses/?lang=es" id="link_3">CC BY-SA</a> )</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778585109003-gobrbl8ig","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/PHOTO-2026-05-05-13-33-27.jpg\" title=\"Los animales de la granja\" width=\"581\" height=\"388\" alt=\"Línea temporal de nuestro proyecto\" /><br /></p>\n<p>Carmen Medina Podadera. Los animales de nuestra granja (<a href=\"https://creativecommons.org/licenses/?lang=es\" id=\"link_3\">CC BY-SA</a> )</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+      <odeBlockId>block-1778585456885-8ept73rti</odeBlockId>
+      <blockName>Recomendaciones para los docentes</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+          <odeBlockId>block-1778585456885-8ept73rti</odeBlockId>
+          <odeIdeviceId>idevice-1778585456883-7la55vjpk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Cada docente debe ajustar esta SdA a sus propias circunstancias, integrando sus intereses, planificación, colaboraciones y, sobre todo, la realidad del grupo con el que trabajará este material. No obstante, es importante recordar que las actividades están organizadas de manera interdependiente, de modo que cada una se basa en la anterior para facilitar nuevos aprendizajes. Por ello, aunque no se realicen todas las actividades sugeridas en cada sección, es aconsejable seguir el orden propuesto para mantener la coherencia de la SdA.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778585456883-7la55vjpk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Cada docente debe ajustar esta SdA a sus propias circunstancias, integrando sus intereses, planificación, colaboraciones y, sobre todo, la realidad del grupo con el que trabajará este material. No obstante, es importante recordar que las actividades están organizadas de manera interdependiente, de modo que cada una se basa en la anterior para facilitar nuevos aprendizajes. Por ello, aunque no se realicen todas las actividades sugeridas en cada sección, es aconsejable seguir el orden propuesto para mantener la coherencia de la SdA.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+      <odeBlockId>block-1778740233869-556n5dcol</odeBlockId>
+      <blockName>Seguridad e Internet</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rmy-buh840mp1</odePageId>
+          <odeBlockId>block-1778740233869-556n5dcol</odeBlockId>
+          <odeIdeviceId>idevice-1778740233868-jnvw63ujg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Infografía.jpeg" width="1024" height="1536" alt="Seguridad e internet" /></p>
+<p>Carmen Medina Podadera. Los animales de nuestra granja (<a href="https://creativecommons.org/licenses/?lang=es" id="link_4">CC BY-SA</a> )</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778740233868-jnvw63ujg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Infografía.jpeg\" width=\"1024\" height=\"1536\" alt=\"Seguridad e internet\" /></p>\n<p>Carmen Medina Podadera. Los animales de nuestra granja (<a href=\"https://creativecommons.org/licenses/?lang=es\" id=\"link_4\">CC BY-SA</a> )</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpf47rn7-ny7lxrfs0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpf47rn7-ny7lxrfs0</odePageId>
+      <odeBlockId>block-1778585639093-0m0i4de4b</odeBlockId>
+      <blockName>Concreción curricular</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rn7-ny7lxrfs0</odePageId>
+          <odeBlockId>block-1778585639093-0m0i4de4b</odeBlockId>
+          <odeIdeviceId>idevice-1778585639090-ski7pnopi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.088%; height: 379.334px;">
+<tbody>
+<tr style="height: 32.6667px;">
+<td style="width: 33.2448%; text-align: center; height: 32.6667px;"><strong>Competencias específicas</strong></td>
+<td style="width: 33.2448%; text-align: center; height: 32.6667px;"><strong>Criterios de evaluación</strong></td>
+<td style="width: 33.2448%; text-align: center; height: 32.6667px;"><strong>Saberes básicos</strong></td>
+</tr>
+<tr style="height: 80.6667px;">
+<td style="width: 33.2448%; height: 80.6667px;">CE 1 y 2. Resolución de problemas</td>
+<td style="width: 33.2448%; height: 80.6667px;">
+<p>MATE.5.B.1: Resolver problemas con datos reales.</p>
+<p>MATE.5.C.1: Planificar la recogida de datos.</p>
+</td>
+<td style="width: 33.2448%; height: 80.6667px;">
+<p>- Estrategias de búsqueda guiada en la red.</p>
+<p>- Planificación de encuestas y tablas de recuento.</p>
+</td>
+</tr>
+<tr style="height: 104.667px;">
+<td style="width: 33.2448%; height: 104.667px;">CE 3. Sentido Estocástico</td>
+<td style="width: 33.2448%; height: 104.667px;">
+<p>MATE.5.C.2: Organizar datos en tablas de doble entrada.</p>
+<p>MATE.5.C.3: Representar datos en gráficos adecuados.</p>
+<p>MATE.5.C.4: Analizar y comunicar información.</p>
+</td>
+<td style="width: 33.2448%; height: 104.667px;">
+<p>- Organización de datos en Google Sheets.</p>
+<p>- Representación mediante pictogramas y barras digitales.</p>
+<p>- Análisis de frecuencias y moda.</p>
+</td>
+</tr>
+<tr style="height: 104.667px;">
+<td style="width: 33.2448%; height: 104.667px;">CE 5. Competencia Digital</td>
+<td style="width: 33.2448%; height: 104.667px;">
+<p>CD.5.1: Buscar información de forma guiada.</p>
+<p>CD.5.2 / CD.5.3: Crear y organizar contenido digital sencillo.<br /> </p>
+</td>
+<td style="width: 33.2448%; height: 104.667px;">
+<p>- Uso funcional de Canva para textos multimodales.</p>
+<p>- Seguridad y protocolos de privacidad en internet.</p>
+</td>
+</tr>
+<tr style="height: 56.6667px;">
+<td style="width: 33.2448%; height: 56.6667px;">CE Transversales (Lengua/Ciencias)</td>
+<td style="width: 33.2448%; height: 56.6667px;">
+<p>LCL.5.2.2: Expresión oral planificada.</p>
+<p>CMN.5.1: Análisis del entorno natural.</p>
+</td>
+<td style="width: 33.2448%; height: 56.6667px;">
+<p>- Observación del entorno rural.</p>
+<p>- Técnicas de exposición oral con apoyo visual.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778585639090-ski7pnopi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.088%; height: 379.334px;\">\n<tbody>\n<tr style=\"height: 32.6667px;\">\n<td style=\"width: 33.2448%; text-align: center; height: 32.6667px;\"><strong>Competencias específicas</strong></td>\n<td style=\"width: 33.2448%; text-align: center; height: 32.6667px;\"><strong>Criterios de evaluación</strong></td>\n<td style=\"width: 33.2448%; text-align: center; height: 32.6667px;\"><strong>Saberes básicos</strong></td>\n</tr>\n<tr style=\"height: 80.6667px;\">\n<td style=\"width: 33.2448%; height: 80.6667px;\">CE 1 y 2. Resolución de problemas</td>\n<td style=\"width: 33.2448%; height: 80.6667px;\">\n<p>MATE.5.B.1: Resolver problemas con datos reales.</p>\n<p>MATE.5.C.1: Planificar la recogida de datos.</p>\n</td>\n<td style=\"width: 33.2448%; height: 80.6667px;\">\n<p>- Estrategias de búsqueda guiada en la red.</p>\n<p>- Planificación de encuestas y tablas de recuento.</p>\n</td>\n</tr>\n<tr style=\"height: 104.667px;\">\n<td style=\"width: 33.2448%; height: 104.667px;\">CE 3. Sentido Estocástico</td>\n<td style=\"width: 33.2448%; height: 104.667px;\">\n<p>MATE.5.C.2: Organizar datos en tablas de doble entrada.</p>\n<p>MATE.5.C.3: Representar datos en gráficos adecuados.</p>\n<p>MATE.5.C.4: Analizar y comunicar información.</p>\n</td>\n<td style=\"width: 33.2448%; height: 104.667px;\">\n<p>- Organización de datos en Google Sheets.</p>\n<p>- Representación mediante pictogramas y barras digitales.</p>\n<p>- Análisis de frecuencias y moda.</p>\n</td>\n</tr>\n<tr style=\"height: 104.667px;\">\n<td style=\"width: 33.2448%; height: 104.667px;\">CE 5. Competencia Digital</td>\n<td style=\"width: 33.2448%; height: 104.667px;\">\n<p>CD.5.1: Buscar información de forma guiada.</p>\n<p>CD.5.2 / CD.5.3: Crear y organizar contenido digital sencillo.<br /> </p>\n</td>\n<td style=\"width: 33.2448%; height: 104.667px;\">\n<p>- Uso funcional de Canva para textos multimodales.</p>\n<p>- Seguridad y protocolos de privacidad en internet.</p>\n</td>\n</tr>\n<tr style=\"height: 56.6667px;\">\n<td style=\"width: 33.2448%; height: 56.6667px;\">CE Transversales (Lengua/Ciencias)</td>\n<td style=\"width: 33.2448%; height: 56.6667px;\">\n<p>LCL.5.2.2: Expresión oral planificada.</p>\n<p>CMN.5.1: Análisis del entorno natural.</p>\n</td>\n<td style=\"width: 33.2448%; height: 56.6667px;\">\n<p>- Observación del entorno rural.</p>\n<p>- Técnicas de exposición oral con apoyo visual.</p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rn7-ny7lxrfs0</odePageId>
+      <odeBlockId>block-1778586013053-77y11lrcp</odeBlockId>
+      <blockName>Paso a paso</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rn7-ny7lxrfs0</odePageId>
+          <odeBlockId>block-1778586013053-77y11lrcp</odeBlockId>
+          <odeIdeviceId>idevice-1778586013050-ges304fir</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.088%;">
+<tbody>
+<tr>
+<td style="width: 33.2448%; text-align: center;"><strong>TAREAS</strong></td>
+<td style="width: 33.2448%; text-align: center;"><strong>OBJETIVOS</strong></td>
+<td style="width: 33.2448%; text-align: center;"><strong>SESIONES</strong></td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">1. Presentamos el proyecto</td>
+<td style="width: 33.2448%;">Activar ideas previas sobre la granja y conocer el reto final del proyecto</td>
+<td style="width: 33.2448%; text-align: center;">1 sesión</td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">2. Investigamos y planificamos</td>
+<td style="width: 33.2448%;">Resolver problemas de la vida cotidiana buscando información sobre la distancia y el coste del viaje.</td>
+<td style="width: 33.2448%; text-align: center;">1-2 sesiones</td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">3. Preparamos la recogida</td>
+<td style="width: 33.2448%;">Diseñar la tabla de recuento para la granja y elaborar la encuesta para las familias</td>
+<td style="width: 33.2448%; text-align: center;">1 sesión</td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">4. ¡Visitamos la granja!</td>
+<td style="width: 33.2448%;">Recoger datos reales de campo mediante el conteo y registro directo de animales</td>
+<td style="width: 33.2448%; text-align: center;">1 sesión</td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">5. Organizamos los datos</td>
+<td style="width: 33.2448%;">Clasificar la información recogida en tablas y comprobar resultados</td>
+<td style="width: 33.2448%; text-align: center;">1-2 sesiones</td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">6. Representamos los datos</td>
+<td style="width: 33.2448%;">Crear pictogramas y gráficos de barras para visualizar las frecuencias de los animales</td>
+<td style="width: 33.2448%; text-align: center;">1-2 sesiones</td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">7. Preparamos presentación</td>
+<td style="width: 33.2448%;">Diseñar la infografía final en Canva integrando datos, gráficos y conclusiones</td>
+<td style="width: 33.2448%; text-align: center;">1 sesión</td>
+</tr>
+<tr>
+<td style="width: 33.2448%;">8. Exponemos y evaluamos</td>
+<td style="width: 33.2448%;">Comunicar oralmente los resultados al grupo y realizar la reflexión final mediante la diana de aprendizaje</td>
+<td style="width: 33.2448%; text-align: center;">1 sesión</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778586013050-ges304fir","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.088%;\">\n<tbody>\n<tr>\n<td style=\"width: 33.2448%; text-align: center;\"><strong>TAREAS</strong></td>\n<td style=\"width: 33.2448%; text-align: center;\"><strong>OBJETIVOS</strong></td>\n<td style=\"width: 33.2448%; text-align: center;\"><strong>SESIONES</strong></td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">1. Presentamos el proyecto</td>\n<td style=\"width: 33.2448%;\">Activar ideas previas sobre la granja y conocer el reto final del proyecto</td>\n<td style=\"width: 33.2448%; text-align: center;\">1 sesión</td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">2. Investigamos y planificamos</td>\n<td style=\"width: 33.2448%;\">Resolver problemas de la vida cotidiana buscando información sobre la distancia y el coste del viaje.</td>\n<td style=\"width: 33.2448%; text-align: center;\">1-2 sesiones</td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">3. Preparamos la recogida</td>\n<td style=\"width: 33.2448%;\">Diseñar la tabla de recuento para la granja y elaborar la encuesta para las familias</td>\n<td style=\"width: 33.2448%; text-align: center;\">1 sesión</td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">4. ¡Visitamos la granja!</td>\n<td style=\"width: 33.2448%;\">Recoger datos reales de campo mediante el conteo y registro directo de animales</td>\n<td style=\"width: 33.2448%; text-align: center;\">1 sesión</td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">5. Organizamos los datos</td>\n<td style=\"width: 33.2448%;\">Clasificar la información recogida en tablas y comprobar resultados</td>\n<td style=\"width: 33.2448%; text-align: center;\">1-2 sesiones</td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">6. Representamos los datos</td>\n<td style=\"width: 33.2448%;\">Crear pictogramas y gráficos de barras para visualizar las frecuencias de los animales</td>\n<td style=\"width: 33.2448%; text-align: center;\">1-2 sesiones</td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">7. Preparamos presentación</td>\n<td style=\"width: 33.2448%;\">Diseñar la infografía final en Canva integrando datos, gráficos y conclusiones</td>\n<td style=\"width: 33.2448%; text-align: center;\">1 sesión</td>\n</tr>\n<tr>\n<td style=\"width: 33.2448%;\">8. Exponemos y evaluamos</td>\n<td style=\"width: 33.2448%;\">Comunicar oralmente los resultados al grupo y realizar la reflexión final mediante la diana de aprendizaje</td>\n<td style=\"width: 33.2448%; text-align: center;\">1 sesión</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rn7-ny7lxrfs0</odePageId>
+      <odeBlockId>block-1778586322740-lh85bpgkm</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rn7-ny7lxrfs0</odePageId>
+          <odeBlockId>block-1778586322740-lh85bpgkm</odeBlockId>
+          <odeIdeviceId>idevice-1778586322738-09xmcf2ss</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para evaluar la Situación de Aprendizaje "Los animales de nuestra granja", se emplearán dos instrumentos principales: una Rúbrica de Producto Digital y una Diana de Autoevaluación.</p>
+<ul>
+<li>Rúbrica de Producto Digital (Infografía en Canva): se evalúa criterios específicos como la representación gráfica de datos mediante pictogramas o barras, el razonamiento estocástico al comparar frecuencias y el uso eficaz de herramientas digitales.<br /></li>
+<li>Diana de Autoevaluación: para fomentar la reflexión individual y la metacognición tras la exposición oral. A través de cinco ejes visuales, el alumnado puntúa su propio desempeño en tareas como la recogida de datos en la granja, el trabajo en equipo y el seguimiento de las instrucciones del REA. Este instrumento es especialmente útil para el alumnado con NEAE, ya que permite una reflexión honesta apoyada en elementos visuales.</li>
+</ul>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/Heteroevaluación.jpeg" width="581" height="388" alt="Rúbrica de evaluación" /></p>
+<p>Carmen Medina Podadera. Los animales de nuestra granja ( <a href="https://creativecommons.org/licenses/?lang=es" id="link_0">CC BY-SA</a> )</p>
+<p><img src="{{context_path}}/content/resources/Autoevaluación.jpeg" width="581" height="581" alt="Diana de autoevaluación" /></p>
+<p>Carmen Medina Podadera. Los animales de nuestra granja ( <a href="https://creativecommons.org/licenses/?lang=es" id="link_1">CC BY-SA</a> )</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778586322738-09xmcf2ss","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para evaluar la Situación de Aprendizaje \"Los animales de nuestra granja\", se emplearán dos instrumentos principales: una Rúbrica de Producto Digital y una Diana de Autoevaluación.</p>\n<ul>\n<li>Rúbrica de Producto Digital (Infografía en Canva): se evalúa criterios específicos como la representación gráfica de datos mediante pictogramas o barras, el razonamiento estocástico al comparar frecuencias y el uso eficaz de herramientas digitales.<br /></li>\n<li>Diana de Autoevaluación: para fomentar la reflexión individual y la metacognición tras la exposición oral. A través de cinco ejes visuales, el alumnado puntúa su propio desempeño en tareas como la recogida de datos en la granja, el trabajo en equipo y el seguimiento de las instrucciones del REA. Este instrumento es especialmente útil para el alumnado con NEAE, ya que permite una reflexión honesta apoyada en elementos visuales.</li>\n</ul>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/Heteroevaluación.jpeg\" width=\"581\" height=\"388\" alt=\"Rúbrica de evaluación\" /></p>\n<p>Carmen Medina Podadera. Los animales de nuestra granja ( <a href=\"https://creativecommons.org/licenses/?lang=es\" id=\"link_0\">CC BY-SA</a> )</p>\n<p><img src=\"{{context_path}}/content/resources/Autoevaluación.jpeg\" width=\"581\" height=\"581\" alt=\"Diana de autoevaluación\" /></p>\n<p>Carmen Medina Podadera. Los animales de nuestra granja ( <a href=\"https://creativecommons.org/licenses/?lang=es\" id=\"link_1\">CC BY-SA</a> )</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpf47rna-bmuo8vvo8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>El desafío</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El desafío</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El desafío</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpf47rna-bmuo8vvo8</odePageId>
+      <odeBlockId>block-1778587075186-4q15rjjjj</odeBlockId>
+      <blockName>¿Cuál es nuestro desafío? Descripción del producto final</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rna-bmuo8vvo8</odePageId>
+          <odeBlockId>block-1778587075186-4q15rjjjj</odeBlockId>
+          <odeIdeviceId>idevice-1778587075184-l9qbl522z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><p style="text-align: justify;">El desafío central que lanzamos a nuestro alumnado es convertirse en expertos investigadores de datos de su entorno rural.<br />El reto es el siguiente: "¿Cómo podemos organizar y explicar de forma visual la vida en nuestra granja para que cualquier persona entienda qué animales hay y cómo es nuestro entorno?".<br />Para superar este desafío, el alumnado deberá enfrentarse a cuatro retos específicos integrados en el proyecto:</p>
+<ul>
+<li style="text-align: justify;">El Reto de la Planificación: antes de salir, deben usar herramientas digitales como Google Maps para investigar la logística del viaje, calculando la distancia y el presupuesto necesario para la entrada a la granja escuela.<br /></li>
+<li style="text-align: justify;">El Reto de Campo (La Misión): durante la visita real a la granja, su misión es realizar un conteo y registro riguroso de los diferentes tipos de animales, utilizando tablas de observación diseñadas por ellos mismos.<br /></li>
+<li style="text-align: justify;">El Reto de la Transformación de Datos: Una vez en el aula, deben ser capaces de transformar esos números brutos en información útil, organizándolos en tablas digitales (Google Sheets) y creando gráficos estadísticos que faciliten la comparación de datos.<br /></li>
+<li style="text-align: justify;"><em><strong>El Gran Reto Final:</strong></em> El culmen del desafío es la creación de una infografía multimodal en Canva. En este producto final, no solo mostrarán sus gráficos, sino que deberán comunicar visualmente sus conclusiones, integrando imágenes de la visita y reflexiones sobre lo aprendido.</li>
+</ul>
+<p>Este desafío está diseñado para que el alumnado deje de ser un receptor pasivo y se convierta en creador de contenido digital. </p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p>Para la elaboración del producto final, se propone el uso de Canva.</p>
+<p>El objetivo  es que el alumnado sea capaz de organizar, representar e interpretar datos estadísticos de manera visual, elaborando una infografía que comunique de forma clara los resultados obtenidos durante la investigación.</p>
+<p>Propongo esta herramienta ya que se adapta a un nivel inicial de competencia digital, permitiendo a mi alumnado iniciarse en la creación de contenido digital de forma sencilla. No requiere habilidades técnicas complejas, pero sí promueve procesos clave como la selección de información, la organización de ideas y la comunicación visual. También, permite integrar en un mismo espacio distintos elementos como texto, imágenes y gráficos, lo que facilita que el alumnado, sobre todo el alumnado NEAE, represente la información de manera global y significativa, favoreciendo así su comprensión. Además, se puede acceder fácilmente a ella a través de los dispositivos con los que contamos en el centro (tablet u ordenador).</p>
+<p>Por otro lado, Canva se adapta al estilo de aprendizaje de mi grupo-clase, donde encontramos alumnado NEAE. Dicho grupo requiere un aprendizaje visual, manipulativo y guiado. Teniendo en cuenta eso, Canva ofrece una interfaz intuitiva que se basa en el arrastre de elementos, lo que permite que el alumnado pueda centrarse en el contenido matemático (los datos) sin que la herramienta suponga una dificultad añadida.</p></div></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778587075184-l9qbl522z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p style=\"text-align: justify;\">El desafío central que lanzamos a nuestro alumnado es convertirse en expertos investigadores de datos de su entorno rural.<br />El reto es el siguiente: \"¿Cómo podemos organizar y explicar de forma visual la vida en nuestra granja para que cualquier persona entienda qué animales hay y cómo es nuestro entorno?\".<br />Para superar este desafío, el alumnado deberá enfrentarse a cuatro retos específicos integrados en el proyecto:</p>\n<ul>\n<li style=\"text-align: justify;\">El Reto de la Planificación: antes de salir, deben usar herramientas digitales como Google Maps para investigar la logística del viaje, calculando la distancia y el presupuesto necesario para la entrada a la granja escuela.<br /></li>\n<li style=\"text-align: justify;\">El Reto de Campo (La Misión): durante la visita real a la granja, su misión es realizar un conteo y registro riguroso de los diferentes tipos de animales, utilizando tablas de observación diseñadas por ellos mismos.<br /></li>\n<li style=\"text-align: justify;\">El Reto de la Transformación de Datos: Una vez en el aula, deben ser capaces de transformar esos números brutos en información útil, organizándolos en tablas digitales (Google Sheets) y creando gráficos estadísticos que faciliten la comparación de datos.<br /></li>\n<li style=\"text-align: justify;\"><em><strong>El Gran Reto Final:</strong></em> El culmen del desafío es la creación de una infografía multimodal en Canva. En este producto final, no solo mostrarán sus gráficos, sino que deberán comunicar visualmente sus conclusiones, integrando imágenes de la visita y reflexiones sobre lo aprendido.</li>\n</ul>\n<p>Este desafío está diseñado para que el alumnado deje de ser un receptor pasivo y se convierta en creador de contenido digital. </p><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Mostrar retroalimentación\" data-text-a=\"Mostrar retroalimentación\" data-text-b=\"Mostrar retroalimentación\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><p>Para la elaboración del producto final, se propone el uso de Canva.</p>\n<p>El objetivo  es que el alumnado sea capaz de organizar, representar e interpretar datos estadísticos de manera visual, elaborando una infografía que comunique de forma clara los resultados obtenidos durante la investigación.</p>\n<p>Propongo esta herramienta ya que se adapta a un nivel inicial de competencia digital, permitiendo a mi alumnado iniciarse en la creación de contenido digital de forma sencilla. No requiere habilidades técnicas complejas, pero sí promueve procesos clave como la selección de información, la organización de ideas y la comunicación visual. También, permite integrar en un mismo espacio distintos elementos como texto, imágenes y gráficos, lo que facilita que el alumnado, sobre todo el alumnado NEAE, represente la información de manera global y significativa, favoreciendo así su comprensión. Además, se puede acceder fácilmente a ella a través de los dispositivos con los que contamos en el centro (tablet u ordenador).</p>\n<p>Por otro lado, Canva se adapta al estilo de aprendizaje de mi grupo-clase, donde encontramos alumnado NEAE. Dicho grupo requiere un aprendizaje visual, manipulativo y guiado. Teniendo en cuenta eso, Canva ofrece una interfaz intuitiva que se basa en el arrastre de elementos, lo que permite que el alumnado pueda centrarse en el contenido matemático (los datos) sin que la herramienta suponga una dificultad añadida.</p></div></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":"<p>Para la elaboración del producto final, se propone el uso de Canva.</p>\n<p>El objetivo  es que el alumnado sea capaz de organizar, representar e interpretar datos estadísticos de manera visual, elaborando una infografía que comunique de forma clara los resultados obtenidos durante la investigación.</p>\n<p>Propongo esta herramienta ya que se adapta a un nivel inicial de competencia digital, permitiendo a mi alumnado iniciarse en la creación de contenido digital de forma sencilla. No requiere habilidades técnicas complejas, pero sí promueve procesos clave como la selección de información, la organización de ideas y la comunicación visual. También, permite integrar en un mismo espacio distintos elementos como texto, imágenes y gráficos, lo que facilita que el alumnado, sobre todo el alumnado NEAE, represente la información de manera global y significativa, favoreciendo así su comprensión. Además, se puede acceder fácilmente a ella a través de los dispositivos con los que contamos en el centro (tablet u ordenador).</p>\n<p>Por otro lado, Canva se adapta al estilo de aprendizaje de mi grupo-clase, donde encontramos alumnado NEAE. Dicho grupo requiere un aprendizaje visual, manipulativo y guiado. Teniendo en cuenta eso, Canva ofrece una interfaz intuitiva que se basa en el arrastre de elementos, lo que permite que el alumnado pueda centrarse en el contenido matemático (los datos) sin que la herramienta suponga una dificultad añadida.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rna-bmuo8vvo8</odePageId>
+      <odeBlockId>block-1778587941435-qzpt936sj</odeBlockId>
+      <blockName>Herramientas</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rna-bmuo8vvo8</odePageId>
+          <odeBlockId>block-1778587941435-qzpt936sj</odeBlockId>
+          <odeIdeviceId>idevice-1778587941433-fts3tkjgx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta es un lista de herramientas que podemos utilizar para completar nuestras tareas y darle vida a nuestro producto final:</p>
+<ul style="list-style-type: circle;">
+<li>Google Maps para conocer la distancia desde la granja de nuestro pueblo al colegio. </li>
+<li>Google Sheets para la recogida de datos.</li>
+<li>Documentos de Google para recoger los datos de forma conjunta.</li>
+<li>Canva para crear nuestra inforgrafía final. </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778587941433-fts3tkjgx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta es un lista de herramientas que podemos utilizar para completar nuestras tareas y darle vida a nuestro producto final:</p>\n<ul style=\"list-style-type: circle;\">\n<li>Google Maps para conocer la distancia desde la granja de nuestro pueblo al colegio. </li>\n<li>Google Sheets para la recogida de datos.</li>\n<li>Documentos de Google para recoger los datos de forma conjunta.</li>\n<li>Canva para crear nuestra inforgrafía final. </li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rna-bmuo8vvo8</odePageId>
+      <odeBlockId>block-1778587323282-frouc5865</odeBlockId>
+      <blockName>Nos organizamos para nuestro desafío</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rna-bmuo8vvo8</odePageId>
+          <odeBlockId>block-1778587323282-frouc5865</odeBlockId>
+          <odeIdeviceId>idevice-1778587323281-gri75mb0h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><p style="text-align: justify;"><em><strong>ORGANIZAMOS LOS GRUPOS</strong></em></p>
+<ul>
+<li style="text-align: justify;"><strong>Gran Grupo:</strong> se utiliza principalmente en los momentos de apertura, puesta en común y cierre. Es el agrupamiento elegido para la presentación del proyecto y activación de ideas previas, la salida a la granja escuela, la organización de los datos recogidos tras la visita y la exposición final del producto.<br /></li>
+<li style="text-align: justify;"><strong>Grupos Cooperativos: </strong>es la modalidad central para las tareas de creación y análisis. Se utiliza para diseñar los instrumentos de recogida de datos, organizar la información en hojas de cálculo, interpretar los resultados y elaborar la infografía final en Canva. Este formato fomenta el trabajo cooperativo y la ayuda entre iguales, lo cual es fundamental para facilitar la inclusión y autonomía del alumnado con necesidades específicas de apoyo educativo.<br /></li>
+<li style="text-align: justify;"><strong>Parejas:</strong> este agrupamiento se reserva para tareas de investigación específica y resolución de problemas, como la búsqueda de distancias y precios o, en algunos casos, para la elaboración de los primeros gráficos de barras y pictogramas.<br /><strong></strong></li>
+<li style="text-align: justify;"><strong>Individual:</strong> se emplea en momentos de responsabilidad personal y reflexión, concretamente para realizar la encuesta con la familia en casa y para la fase final de autoevaluación y metacognición mediante la "Diana de Aprendizaje"</li>
+</ul>
+<p></p>
+<p><em><strong>ORGANIZACIÓN DE LAS TAREAS</strong></em></p>
+<p style="text-align: justify;">Para alcanzar nuestro objetivo final, iremos completando una serie de pasos y tareas, dedicando a cada uno de ellos una o varias sesiones de clase.</p>
+<p style="text-align: justify;">En la sección de retroalimentación se encuentran todas las tareas y pasos que seguiremos en nuestro proyecto.</p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p><strong>Primera sesión: presentamos el proyecto</strong></p>
+<p>Presentación del proyecto y conformación de los equipos de trabajo. Activar ideas previas sobre la granja.</p>
+<p><strong>Segunda sesión: investigamos y planificamos</strong></p>
+<p>Resolver problemas de la vida cotidiana buscando información sobre la distancia y el coste del viaje.</p>
+<p><strong>Tercera sesión: preparamos la recogida</strong></p>
+<p>Diseñar la tabla de recuento para la granja y elaborar la encuesta para las familias.</p>
+<p><strong>Cuarta sesión: ¡Visitamos la granja!</strong></p>
+<p>Recoger datos reales de campo mediante el conteo y registro directo de animales</p>
+<p><strong>Quinta sesión: organizamos los datos </strong></p>
+<p>Clasificar la información recogida en tablas y comprobar resultados.</p>
+<p><strong>Sexta sesión: representamos los datos</strong></p>
+<p>Crear pictogramas y gráficos de barras para visualizar las frecuencias de los animales.</p>
+<p><strong>Séptima sesión: preparamos presentación</strong></p>
+<p>Diseñar la infografía final en Canva integrando datos, gráficos y conclusiones.</p>
+<p><strong>Octava sesión: exponemos y evaluamos</strong></p>
+<p>Comunicar oralmente los resultados al grupo y realizar la reflexión final mediante la diana de aprendizaje</p></div></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778587323281-gri75mb0h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p style=\"text-align: justify;\"><em><strong>ORGANIZAMOS LOS GRUPOS</strong></em></p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Gran Grupo:</strong> se utiliza principalmente en los momentos de apertura, puesta en común y cierre. Es el agrupamiento elegido para la presentación del proyecto y activación de ideas previas, la salida a la granja escuela, la organización de los datos recogidos tras la visita y la exposición final del producto.<br /></li>\n<li style=\"text-align: justify;\"><strong>Grupos Cooperativos: </strong>es la modalidad central para las tareas de creación y análisis. Se utiliza para diseñar los instrumentos de recogida de datos, organizar la información en hojas de cálculo, interpretar los resultados y elaborar la infografía final en Canva. Este formato fomenta el trabajo cooperativo y la ayuda entre iguales, lo cual es fundamental para facilitar la inclusión y autonomía del alumnado con necesidades específicas de apoyo educativo.<br /></li>\n<li style=\"text-align: justify;\"><strong>Parejas:</strong> este agrupamiento se reserva para tareas de investigación específica y resolución de problemas, como la búsqueda de distancias y precios o, en algunos casos, para la elaboración de los primeros gráficos de barras y pictogramas.<br /><strong></strong></li>\n<li style=\"text-align: justify;\"><strong>Individual:</strong> se emplea en momentos de responsabilidad personal y reflexión, concretamente para realizar la encuesta con la familia en casa y para la fase final de autoevaluación y metacognición mediante la \"Diana de Aprendizaje\"</li>\n</ul>\n<p></p>\n<p><em><strong>ORGANIZACIÓN DE LAS TAREAS</strong></em></p>\n<p style=\"text-align: justify;\">Para alcanzar nuestro objetivo final, iremos completando una serie de pasos y tareas, dedicando a cada uno de ellos una o varias sesiones de clase.</p>\n<p style=\"text-align: justify;\">En la sección de retroalimentación se encuentran todas las tareas y pasos que seguiremos en nuestro proyecto.</p><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Mostrar retroalimentación\" data-text-a=\"Mostrar retroalimentación\" data-text-b=\"Mostrar retroalimentación\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><p><strong>Primera sesión: presentamos el proyecto</strong></p>\n<p>Presentación del proyecto y conformación de los equipos de trabajo. Activar ideas previas sobre la granja.</p>\n<p><strong>Segunda sesión: investigamos y planificamos</strong></p>\n<p>Resolver problemas de la vida cotidiana buscando información sobre la distancia y el coste del viaje.</p>\n<p><strong>Tercera sesión: preparamos la recogida</strong></p>\n<p>Diseñar la tabla de recuento para la granja y elaborar la encuesta para las familias.</p>\n<p><strong>Cuarta sesión: ¡Visitamos la granja!</strong></p>\n<p>Recoger datos reales de campo mediante el conteo y registro directo de animales</p>\n<p><strong>Quinta sesión: organizamos los datos </strong></p>\n<p>Clasificar la información recogida en tablas y comprobar resultados.</p>\n<p><strong>Sexta sesión: representamos los datos</strong></p>\n<p>Crear pictogramas y gráficos de barras para visualizar las frecuencias de los animales.</p>\n<p><strong>Séptima sesión: preparamos presentación</strong></p>\n<p>Diseñar la infografía final en Canva integrando datos, gráficos y conclusiones.</p>\n<p><strong>Octava sesión: exponemos y evaluamos</strong></p>\n<p>Comunicar oralmente los resultados al grupo y realizar la reflexión final mediante la diana de aprendizaje</p></div></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":"<p><strong>Primera sesión: presentamos el proyecto</strong></p>\n<p>Presentación del proyecto y conformación de los equipos de trabajo. Activar ideas previas sobre la granja.</p>\n<p><strong>Segunda sesión: investigamos y planificamos</strong></p>\n<p>Resolver problemas de la vida cotidiana buscando información sobre la distancia y el coste del viaje.</p>\n<p><strong>Tercera sesión: preparamos la recogida</strong></p>\n<p>Diseñar la tabla de recuento para la granja y elaborar la encuesta para las familias.</p>\n<p><strong>Cuarta sesión: ¡Visitamos la granja!</strong></p>\n<p>Recoger datos reales de campo mediante el conteo y registro directo de animales</p>\n<p><strong>Quinta sesión: organizamos los datos </strong></p>\n<p>Clasificar la información recogida en tablas y comprobar resultados.</p>\n<p><strong>Sexta sesión: representamos los datos</strong></p>\n<p>Crear pictogramas y gráficos de barras para visualizar las frecuencias de los animales.</p>\n<p><strong>Séptima sesión: preparamos presentación</strong></p>\n<p>Diseñar la infografía final en Canva integrando datos, gráficos y conclusiones.</p>\n<p><strong>Octava sesión: exponemos y evaluamos</strong></p>\n<p>Comunicar oralmente los resultados al grupo y realizar la reflexión final mediante la diana de aprendizaje</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpf47rnc-2is66inob</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nos ponemos en marcha</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nos ponemos en marcha</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nos ponemos en marcha</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpf47rnc-2is66inob</odePageId>
+      <odeBlockId>block-1778588160136-7piow1lte</odeBlockId>
+      <blockName>Primer paso</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rnc-2is66inob</odePageId>
+          <odeBlockId>block-1778588160136-7piow1lte</odeBlockId>
+          <odeIdeviceId>idevice-1778588160135-j7yjz4c6z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El primer paso es conocer qué sabemos, qué queremos saber y que vamos a saber sobre las granjas.  Para esto podéis hacer una lluvias de ideas e id apuntando las ideas que cada miembro del grupo va lanzando. </p>
+<p style="text-align: justify;">Una vez hecho esto, es hora de investigar sobre el ello. Los recursos proporcionarán toda la información necesaria para crear nuestro producto final. Asimismo, durante la investigación del contenido, visitaremos la granja de nuestro pueblo para recoger datos reales, que analizaremos de forma conjunta en el aula. Se presentará el producto final en Canva. </p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><img src="{{context_path}}/content/resources/PHOTO-2026-05-05-13-33-27.jpg" width="581" height="388" alt="Mapa mental de nuestra SdA." /></p>
+<p style="text-align: justify;">Carmen Medina Podadera. Los animales de nuestra granja (<a href="https://creativecommons.org/licenses/?lang=es" id="link_2">CC BY-SA</a> )</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778588160135-j7yjz4c6z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El primer paso es conocer qué sabemos, qué queremos saber y que vamos a saber sobre las granjas.  Para esto podéis hacer una lluvias de ideas e id apuntando las ideas que cada miembro del grupo va lanzando. </p>\n<p style=\"text-align: justify;\">Una vez hecho esto, es hora de investigar sobre el ello. Los recursos proporcionarán toda la información necesaria para crear nuestro producto final. Asimismo, durante la investigación del contenido, visitaremos la granja de nuestro pueblo para recoger datos reales, que analizaremos de forma conjunta en el aula. Se presentará el producto final en Canva. </p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/PHOTO-2026-05-05-13-33-27.jpg\" width=\"581\" height=\"388\" alt=\"Mapa mental de nuestra SdA.\" /></p>\n<p style=\"text-align: justify;\">Carmen Medina Podadera. Los animales de nuestra granja (<a href=\"https://creativecommons.org/licenses/?lang=es\" id=\"link_2\">CC BY-SA</a> )</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rnc-2is66inob</odePageId>
+      <odeBlockId>block-1778588459545-nfxbxuhci</odeBlockId>
+      <blockName>Guía</blockName>
+      <iconName>calculate</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rnc-2is66inob</odePageId>
+          <odeBlockId>block-1778588459545-nfxbxuhci</odeBlockId>
+          <odeIdeviceId>idevice-1778588459543-yfc304dgq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><p>La información de la retroalimentación puede servir como guía para elaborar la infografía final. </p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p style="text-align: justify;">1. Información Logística del Viaje<br /></p>
+<ul style="list-style-type: circle; text-align: justify;">
+<li>Distancia.</li>
+<li>Coste.</li>
+</ul>
+<p style="text-align: justify;">2. Los Protagonistas</p>
+<ul style="list-style-type: circle; text-align: justify;">
+<li>Animales y Cantidades.<br /></li>
+<li>Registro de Datos: Deben aparecer claramente los nombres de los animales que observaron durante la visita y las cantidades exactas que registraron en sus tablas de conteo.</li>
+</ul>
+<p style="text-align: justify;"><br />3. Representación Gráfica<br /></p>
+<ul style="list-style-type: circle; text-align: justify;">
+<li>Gráficos Estadísticos.<br /></li>
+<li>Precisión: Los gráficos deben representar fielmente los datos recogidos, asegurando que la correspondencia entre el dato y el gráfico sea correcta.</li>
+</ul>
+<p style="text-align: justify;">4. Interpretación y Conclusiones</p>
+<ul style="list-style-type: circle; text-align: justify;">
+<li>Análisis de Datos: el alumnado debe explicar qué significan los datos. <br /></li>
+<li>Respuesta al Reto, a la pregunta inicial.</li>
+</ul>
+<p style="text-align: justify;"><br />5. Diseño Visual y Accesibilidad (DUA)<br /></p>
+<ul style="list-style-type: circle;">
+<li style="text-align: justify;">Iconos e Imágenes: se recomienda usar iconos representativos (por ejemplo, un icono más grande para el animal más frecuente) y las fotos reales que tomaron durante la visita a la granja.<br /></li>
+<li style="text-align: justify;">Organización: la información debe estar jerarquizada y ordenada, de modo que cualquier persona que vea la infografía pueda entender el mensaje de un "golpe de vista".<br /></li>
+<li style="text-align: justify;">Texto Multimodal: una combinación equilibrada de texto breve, imágenes y gráficos para facilitar la comprensión de todos los compañeros.</li>
+</ul></div></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778588459543-yfc304dgq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p>La información de la retroalimentación puede servir como guía para elaborar la infografía final. </p><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Mostrar retroalimentación\" data-text-a=\"Mostrar retroalimentación\" data-text-b=\"Mostrar retroalimentación\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><p style=\"text-align: justify;\">1. Información Logística del Viaje<br /></p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Distancia.</li>\n<li>Coste.</li>\n</ul>\n<p style=\"text-align: justify;\">2. Los Protagonistas</p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Animales y Cantidades.<br /></li>\n<li>Registro de Datos: Deben aparecer claramente los nombres de los animales que observaron durante la visita y las cantidades exactas que registraron en sus tablas de conteo.</li>\n</ul>\n<p style=\"text-align: justify;\"><br />3. Representación Gráfica<br /></p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Gráficos Estadísticos.<br /></li>\n<li>Precisión: Los gráficos deben representar fielmente los datos recogidos, asegurando que la correspondencia entre el dato y el gráfico sea correcta.</li>\n</ul>\n<p style=\"text-align: justify;\">4. Interpretación y Conclusiones</p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Análisis de Datos: el alumnado debe explicar qué significan los datos. <br /></li>\n<li>Respuesta al Reto, a la pregunta inicial.</li>\n</ul>\n<p style=\"text-align: justify;\"><br />5. Diseño Visual y Accesibilidad (DUA)<br /></p>\n<ul style=\"list-style-type: circle;\">\n<li style=\"text-align: justify;\">Iconos e Imágenes: se recomienda usar iconos representativos (por ejemplo, un icono más grande para el animal más frecuente) y las fotos reales que tomaron durante la visita a la granja.<br /></li>\n<li style=\"text-align: justify;\">Organización: la información debe estar jerarquizada y ordenada, de modo que cualquier persona que vea la infografía pueda entender el mensaje de un \"golpe de vista\".<br /></li>\n<li style=\"text-align: justify;\">Texto Multimodal: una combinación equilibrada de texto breve, imágenes y gráficos para facilitar la comprensión de todos los compañeros.</li>\n</ul></div></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":"<p style=\"text-align: justify;\">1. Información Logística del Viaje<br /></p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Distancia.</li>\n<li>Coste.</li>\n</ul>\n<p style=\"text-align: justify;\">2. Los Protagonistas</p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Animales y Cantidades.<br /></li>\n<li>Registro de Datos: Deben aparecer claramente los nombres de los animales que observaron durante la visita y las cantidades exactas que registraron en sus tablas de conteo.</li>\n</ul>\n<p style=\"text-align: justify;\"><br />3. Representación Gráfica<br /></p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Gráficos Estadísticos.<br /></li>\n<li>Precisión: Los gráficos deben representar fielmente los datos recogidos, asegurando que la correspondencia entre el dato y el gráfico sea correcta.</li>\n</ul>\n<p style=\"text-align: justify;\">4. Interpretación y Conclusiones</p>\n<ul style=\"list-style-type: circle; text-align: justify;\">\n<li>Análisis de Datos: el alumnado debe explicar qué significan los datos. <br /></li>\n<li>Respuesta al Reto, a la pregunta inicial.</li>\n</ul>\n<p style=\"text-align: justify;\"><br />5. Diseño Visual y Accesibilidad (DUA)<br /></p>\n<ul style=\"list-style-type: circle;\">\n<li style=\"text-align: justify;\">Iconos e Imágenes: se recomienda usar iconos representativos (por ejemplo, un icono más grande para el animal más frecuente) y las fotos reales que tomaron durante la visita a la granja.<br /></li>\n<li style=\"text-align: justify;\">Organización: la información debe estar jerarquizada y ordenada, de modo que cualquier persona que vea la infografía pueda entender el mensaje de un \"golpe de vista\".<br /></li>\n<li style=\"text-align: justify;\">Texto Multimodal: una combinación equilibrada de texto breve, imágenes y gráficos para facilitar la comprensión de todos los compañeros.</li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rnc-2is66inob</odePageId>
+      <odeBlockId>block-1778588833433-z0wuhcemv</odeBlockId>
+      <blockName>Recursos</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rnc-2is66inob</odePageId>
+          <odeBlockId>block-1778588833433-z0wuhcemv</odeBlockId>
+          <odeIdeviceId>idevice-1778588833431-8ei0akv6v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.granjaescuelamagina.com/" title="Granja Escuela Sierra Mágina" id="link_0">Granja Escuela Sierra Mágina</a></p>
+<p><a href="https://www.google.com/maps" title="Google Maps" id="link_1">Google Maps</a></p>
+<p><a href="https://www.canva.com/templates" title="Canva" id="link_2" style="color: #0d6efd;">Canva</a></p>
+<p><strong>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</strong></p>
+<p>- Para el alumnado</p>
+<p><a href="https://padlet.com/mmedpod541/los-animales-de-nuestra-granja-7cu4x45ogbs9z8fo" id="link_6">Padlet</a></p>
+<p>- Para el docente </p>
+<p><a href="https://wakelet.com/wake/WZXtdwD_fMKqd8T72RoNj" id="link_3" title="">Wakelet</a></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778588833431-8ei0akv6v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.granjaescuelamagina.com/\" title=\"Granja Escuela Sierra Mágina\" id=\"link_0\">Granja Escuela Sierra Mágina</a></p>\n<p><a href=\"https://www.google.com/maps\" title=\"Google Maps\" id=\"link_1\">Google Maps</a></p>\n<p><a href=\"https://www.canva.com/templates\" title=\"Canva\" id=\"link_2\" style=\"color: #0d6efd;\">Canva</a></p>\n<p><strong>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</strong></p>\n<p>- Para el alumnado</p>\n<p><a href=\"https://padlet.com/mmedpod541/los-animales-de-nuestra-granja-7cu4x45ogbs9z8fo\" id=\"link_6\">Padlet</a></p>\n<p>- Para el docente </p>\n<p><a href=\"https://wakelet.com/wake/WZXtdwD_fMKqd8T72RoNj\" id=\"link_3\" title=\"\">Wakelet</a></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpf47rnd-4lj5u8w44</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Demuestra lo que sabes </pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Demuestra lo que sabes </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Demuestra lo que sabes </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpf47rnd-4lj5u8w44</odePageId>
+      <odeBlockId>block-1778589126912-acs60auam</odeBlockId>
+      <blockName>Evaluar para mejorar</blockName>
+      <iconName>ask</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rnd-4lj5u8w44</odePageId>
+          <odeBlockId>block-1778589126912-acs60auam</odeBlockId>
+          <odeIdeviceId>idevice-1778589126910-19px5irh9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El punto culminante del proyecto es la creación del producto final: una infografía multimodal en Canva. En esta tarea, los equipos deben sintetizar todo su trabajo, integrando los datos logísticos, los registros de animales, las gráficas elaboradas y sus propias conclusiones sobre la moda o los resultados más frecuentes. Esta herramienta se justifica pedagógicamente por su capacidad para permitir que el alumnado se convierta en creador de contenido, facilitando la comunicación de ideas matemáticas de forma creativa y accesible para todos.</p>
+<p style="text-align: justify;">Finalmente, el proceso se cierra con una exposición oral y una fase de evaluación integral que combina la heteroevaluación docente con la metacognición del estudiante. Como docentes, emplearemos una rúbrica de producto digital para valorar cualitativamente la precisión de los datos y la competencia digital, mientras que el alumno completa individualmente una Diana de Aprendizaje. Esta reflexión final, apoyada en una asamblea grupal, permite que cada estudiante identifique sus logros en el trabajo cooperativo y su capacidad para interpretar el mundo a través de los datos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778589126910-19px5irh9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El punto culminante del proyecto es la creación del producto final: una infografía multimodal en Canva. En esta tarea, los equipos deben sintetizar todo su trabajo, integrando los datos logísticos, los registros de animales, las gráficas elaboradas y sus propias conclusiones sobre la moda o los resultados más frecuentes. Esta herramienta se justifica pedagógicamente por su capacidad para permitir que el alumnado se convierta en creador de contenido, facilitando la comunicación de ideas matemáticas de forma creativa y accesible para todos.</p>\n<p style=\"text-align: justify;\">Finalmente, el proceso se cierra con una exposición oral y una fase de evaluación integral que combina la heteroevaluación docente con la metacognición del estudiante. Como docentes, emplearemos una rúbrica de producto digital para valorar cualitativamente la precisión de los datos y la competencia digital, mientras que el alumno completa individualmente una Diana de Aprendizaje. Esta reflexión final, apoyada en una asamblea grupal, permite que cada estudiante identifique sus logros en el trabajo cooperativo y su capacidad para interpretar el mundo a través de los datos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpf47rne-f0tltafzh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpf47rne-f0tltafzh</odePageId>
+      <odeBlockId>block-1778740507695-wa0xpfr5p</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rne-f0tltafzh</odePageId>
+          <odeBlockId>block-1778740507695-wa0xpfr5p</odeBlockId>
+          <odeIdeviceId>idevice-1778740507691-huvme3fpq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.068%;">
+<tbody>
+<tr>
+<td style="width: 49.9661%;">Título</td>
+<td style="width: 49.9661%;">Los animales de nuestra granja</td>
+</tr>
+<tr>
+<td style="width: 49.9661%;">Autoría</td>
+<td style="width: 49.9661%;">Carmen Medina Podadera</td>
+</tr>
+<tr>
+<td style="width: 49.9661%;">Licencia</td>
+<td style="width: 49.9661%;" id="link_1"><a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>Este contenido fue creado con <a href="https://exelearning.net/" id="link_2">eXeLearning</a> el editor libre y de fuente abierta diseñado para crear recursos educativos. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778740507691-huvme3fpq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.068%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9661%;\">Título</td>\n<td style=\"width: 49.9661%;\">Los animales de nuestra granja</td>\n</tr>\n<tr>\n<td style=\"width: 49.9661%;\">Autoría</td>\n<td style=\"width: 49.9661%;\">Carmen Medina Podadera</td>\n</tr>\n<tr>\n<td style=\"width: 49.9661%;\">Licencia</td>\n<td style=\"width: 49.9661%;\" id=\"link_1\"><a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">Creative Commons BY-SA 4.0</a></td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<p>Este contenido fue creado con <a href=\"https://exelearning.net/\" id=\"link_2\">eXeLearning</a> el editor libre y de fuente abierta diseñado para crear recursos educativos. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rne-f0tltafzh</odePageId>
+      <odeBlockId>block-1778740756991-j8621fhcy</odeBlockId>
+      <blockName>Licencia y uso</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rne-f0tltafzh</odePageId>
+          <odeBlockId>block-1778740756991-j8621fhcy</odeBlockId>
+          <odeIdeviceId>idevice-1778740756988-78akupkmo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este recurso educativo abierto tiene licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" id="link_3">licencia CC BY-SA</a>, por lo se puede utilizar, descargar, modificar y adaptar libremente, siempre que se reconozca la autoría del mismo y, en caso de modificarlo y publicar una nueva versión, se licencie con la misma licencia CC BY-SA. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778740756988-78akupkmo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este recurso educativo abierto tiene licencia <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" id=\"link_3\">licencia CC BY-SA</a>, por lo se puede utilizar, descargar, modificar y adaptar libremente, siempre que se reconozca la autoría del mismo y, en caso de modificarlo y publicar una nueva versión, se licencie con la misma licencia CC BY-SA. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpf47rne-f0tltafzh</odePageId>
+      <odeBlockId>block-1778740839590-ayw9xl5qr</odeBlockId>
+      <blockName>Descargar el fichero fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpf47rne-f0tltafzh</odePageId>
+          <odeBlockId>block-1778740839590-ayw9xl5qr</odeBlockId>
+          <odeIdeviceId>idevice-1778740839587-1s2kqb14r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><em>Información general sobre este recurso educativo</em></p>
+<table border="1" style="width: 100.074%;">
+<tbody>
+<tr>
+<td style="width: 49.8896%;">Título</td>
+<td style="width: 49.8896%;">Los animales de nuestra granja</td>
+</tr>
+<tr>
+<td style="width: 49.8896%;">Descripción </td>
+<td style="width: 49.8896%;">Proyecto Los animales de nuestra granja</td>
+</tr>
+<tr>
+<td style="width: 49.8896%;">Autoría</td>
+<td style="width: 49.8896%;">Carmen Medina Podadera</td>
+</tr>
+<tr>
+<td style="width: 49.8896%;">Licencia </td>
+<td style="width: 49.8896%;" id="link_4"><a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778740839587-1s2kqb14r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><em>Información general sobre este recurso educativo</em></p>\n<table border=\"1\" style=\"width: 100.074%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.8896%;\">Título</td>\n<td style=\"width: 49.8896%;\">Los animales de nuestra granja</td>\n</tr>\n<tr>\n<td style=\"width: 49.8896%;\">Descripción </td>\n<td style=\"width: 49.8896%;\">Proyecto Los animales de nuestra granja</td>\n</tr>\n<tr>\n<td style=\"width: 49.8896%;\">Autoría</td>\n<td style=\"width: 49.8896%;\">Carmen Medina Podadera</td>\n</tr>\n<tr>\n<td style=\"width: 49.8896%;\">Licencia </td>\n<td style=\"width: 49.8896%;\" id=\"link_4\"><a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">Creative Commons BY-SA 4.0</a></td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
